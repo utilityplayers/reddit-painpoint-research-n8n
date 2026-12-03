@@ -12,7 +12,7 @@ fi
 QUERY="${1:-CRM}"
 SUBS="${2:-saas,startups}"
 if [[ -n "${RAPIDAPI_KEY:-}" && "${RAPIDAPI_KEY}" != "YOUR_RAPIDAPI_KEY" ]]; then
-  HOST="${RAPIDAPI_HOST:-reddit-painpoint-search-api.p.rapidapi.com}"
+  HOST="${RAPIDAPI_HOST:-reddit-pain-point-search-scraper-api.p.rapidapi.com}"
   curl -sS "https://${HOST}/v1/painpoints?q=$(printf %s "$QUERY" | jq -sRr @uri)&subreddits=${SUBS}&time=year&limit=10&includeMarkdown=true" \
     -H "X-RapidAPI-Key: ${RAPIDAPI_KEY}" \
     -H "X-RapidAPI-Host: ${HOST}"

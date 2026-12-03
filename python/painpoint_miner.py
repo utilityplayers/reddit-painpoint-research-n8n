@@ -36,7 +36,7 @@ def main() -> int:
     )
     rapid_key = os.environ.get("RAPIDAPI_KEY")
     if rapid_key and rapid_key != "YOUR_RAPIDAPI_KEY":
-        host = os.environ.get("RAPIDAPI_HOST", "reddit-painpoint-search-api.p.rapidapi.com")
+        host = os.environ.get("RAPIDAPI_HOST", "reddit-pain-point-search-scraper-api.p.rapidapi.com")
         url = f"https://{host}/v1/painpoints?{params}"
         headers = {"X-RapidAPI-Key": rapid_key, "X-RapidAPI-Host": host, "Accept": "application/json"}
     else:

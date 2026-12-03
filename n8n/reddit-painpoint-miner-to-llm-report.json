@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Reddit pain-point miner \u2192 LLM report\n\n1. Open **Set Input** and replace `YOUR_API_PROXY_SECRET` (Worker origin, works today) *or* switch the HTTP node to RapidAPI once the listing is public (`YOUR_RAPIDAPI_KEY` + `reddit-painpoint-search-api.p.rapidapi.com`).\n2. Set a product or category (`CRM`, `invoice automation`, \u2026) and optional subreddits.\n3. Import this JSON into n8n and click Test workflow.\n\nDocs / origin: https://reddit-painpoint-api.toolman98.workers.dev/openapi.json\nApify Actor: https://apify.com/toolman98/reddit-painpoint-search-scraper\nRepo: https://github.com/utilityplayers/reddit-painpoint-research-n8n\n\nNo secrets are stored in this template.",
+        "content": "## Reddit pain-point miner \u2192 LLM report\n\n1. Open **Set Input** and replace `YOUR_API_PROXY_SECRET` (Worker origin, works today) *or* switch the HTTP node to the live RapidAPI listing (`YOUR_RAPIDAPI_KEY` + `reddit-pain-point-search-scraper-api.p.rapidapi.com`, docs: https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api).\n2. Set a product or category (`CRM`, `invoice automation`, \u2026) and optional subreddits.\n3. Import this JSON into n8n and click Test workflow.\n\nDocs / origin: https://reddit-painpoint-api.toolman98.workers.dev/openapi.json\nApify Actor: https://apify.com/toolman98/reddit-painpoint-search-scraper\nRepo: https://github.com/utilityplayers/reddit-painpoint-research-n8n\n\nNo secrets are stored in this template.",
         "height": 360,
         "width": 420,
         "color": 5

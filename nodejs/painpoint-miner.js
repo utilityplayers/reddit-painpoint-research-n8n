@@ -36,7 +36,7 @@ const rapidKey = process.env.RAPIDAPI_KEY;
 let url;
 const headers = { Accept: "application/json" };
 if (rapidKey && rapidKey !== "YOUR_RAPIDAPI_KEY") {
-  const host = process.env.RAPIDAPI_HOST || "reddit-painpoint-search-api.p.rapidapi.com";
+  const host = process.env.RAPIDAPI_HOST || "reddit-pain-point-search-scraper-api.p.rapidapi.com";
   url = `https://${host}/v1/painpoints?${params}`;
   headers["X-RapidAPI-Key"] = rapidKey;
   headers["X-RapidAPI-Host"] = host;

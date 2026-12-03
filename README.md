@@ -6,7 +6,7 @@ This repository is the 1:1 distribution companion to:
 
 - The live Cloudflare Worker API at [reddit-painpoint-api.toolman98.workers.dev](https://reddit-painpoint-api.toolman98.workers.dev) (`GET /health` and `GET /openapi.json` are public)
 - The Apify Actor [`toolman98/reddit-painpoint-search-scraper`](https://apify.com/toolman98/reddit-painpoint-search-scraper) (console: [LNNjZrMuzCBqiVCWv](https://console.apify.com/actors/LNNjZrMuzCBqiVCWv))
-- An **upcoming RapidAPI listing** (`reddit-painpoint-search-api`) that will import the same OpenAPI 3.0.3 document — see `config/rapidapi.json`
+- The live RapidAPI listing [Reddit Pain-Point & Search Scraper API](https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api) (`reddit-pain-point-search-scraper-api`) — see `config/rapidapi.json`
 
 It ships runnable **Python**, **Node.js** and **cURL** examples, **real (abridged) JSON from live smoke tests**, and an **importable n8n workflow**. Zero secrets in the repo — placeholders only.
 
@@ -41,7 +41,7 @@ flowchart LR
   subgraph Origins
     W[Cloudflare Worker API]
     A[Apify Actor]
-    R[Upcoming RapidAPI gateway]
+    R[RapidAPI gateway]
   end
   subgraph Upstream["Public Reddit sources"]
     OR[old.reddit.com / www.reddit.com JSON + RSS]
@@ -93,7 +93,7 @@ python3 python/painpoint_miner.py "CRM" saas,startups
 2. Open **Set Input** and replace `YOUR_API_PROXY_SECRET`.
 3. Click **Test workflow**. Append an OpenAI / Anthropic / local LLM node to the `prompt` field if you want a written report.
 
-When the RapidAPI listing is public, change `apiBaseUrl` to `https://reddit-painpoint-search-api.p.rapidapi.com` and swap the header to `X-RapidAPI-Key` / `X-RapidAPI-Host`.
+To use the live RapidAPI listing, change `apiBaseUrl` to `https://reddit-pain-point-search-scraper-api.p.rapidapi.com` and swap the header to `X-RapidAPI-Key` / `X-RapidAPI-Host`. Hub docs: https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api
 
 ## Live sample (abridged)
 

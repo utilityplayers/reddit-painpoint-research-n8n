@@ -1,0 +1,77 @@
+{
+  "source": "arctic-shift",
+  "count": 8,
+  "posts": [
+    {
+      "id": "1ybqjgv",
+      "title": "Big catching before moving to production",
+      "subreddit": "SaaS",
+      "author": "Pure-Researcher-8229",
+      "score": 1,
+      "upvoteRatio": 1,
+      "numComments": 0,
+      "createdUtc": 1796292836,
+      "createdIso": "2026-12-03T10:13:56.000Z",
+      "permalink": "https://www.reddit.com/r/SaaS/comments/1ybqjgv/big_catching_before_moving_to_production/",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ybqjgv/big_catching_before_moving_to_production/",
+      "domain": "self.SaaS",
+      "flair": null,
+      "over18": false,
+      "isSelf": true,
+      "selftext": "Any tips or processes for catching more bugs before moving to production. \n\nWe have a small team so can only do so much testing but we've been getting a lot of big bugs reports recently ",
+      "painPointSignals": {
+        "categories": [
+          "complaint",
+          "question"
+        ],
+        "keywords": [
+          "bugs",
+          "any tips"
+        ],
+        "hits": {
+          "complaint": [
+            "bugs"
+          ],
+          "question": [
+            "any tips"
+          ]
+        }
+      },
+      "painScore": 61.2,
+      "llmReadyMarkdown": "# Big catching before moving to production\n\n- Subreddit: r/SaaS\n- Author: u/Pure-Researcher-8229\n- Score: 1 | Comments: 0 | Pain score: 61.2\n- When: 2026-12-03T10:13:56.000Z\n- Link: https://www.reddit.com/r/SaaS/comments/1ybqjgv/big_catching_before_moving_to_production/\n- Signals: complaint, question\n- Keywords: bugs, any tips\n\n## Post\n\nAny tips or processes for catching more bugs before moving to…"
+    },
+    {
+      "id": "1ybs2e2",
+      "title": "What is one problem you wish AI could solve for you?",
+      "subreddit": "SaaS",
+      "author": "OrganicHamster8501",
+      "score": 1,
+      "upvoteRatio": 1,
+      "numComments": 0,
+      "createdUtc": 1796298304,
+      "createdIso": "2026-12-03T11:45:04.000Z",
+      "permalink": "https://www.reddit.com/r/SaaS/comments/1ybs2e2/what_is_one_problem_you_wish_ai_could_solve_for/",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ybs2e2/what_is_one_problem_you_wish_ai_could_solve_for/",
+      "domain": "self.SaaS",
+      "flair": null,
+      "over18": false,
+      "isSelf": true,
+      "selftext": "",
+      "painPointSignals": {
+        "categories": [
+          "complaint"
+        ],
+        "keywords": [
+          "problem"
+        ],
+        "hits": {
+          "complaint": [
+            "problem"
+          ]
+        }
+      },
+      "painScore": 51.8,
+      "llmReadyMarkdown": "# What is one problem you wish AI could solve for you?\n\n- Subreddit: r/SaaS\n- Author: u/OrganicHamster8501\n- Score: 1 | Comments: 0 | Pain score: 51.8\n- When: 2026-12-03T11:45:04.000Z\n- Link: https://www.reddit.com/r/SaaS/comments/1ybs2e2/what_is_one_problem_you_wish_ai_could_solve_for/\n- Signals: complaint\n- Keywords: problem\n\n## Post\n\n_(no self text)_"
+    }
+  ]
+}

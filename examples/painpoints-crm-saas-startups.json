@@ -1,0 +1,190 @@
+{
+  "source": "arctic-shift",
+  "query": "CRM",
+  "expandedQueries": [
+    "CRM",
+    "CRM alternative",
+    "CRM pricing",
+    "CRM frustrated",
+    "CRM recommendation",
+    "wish there was CRM"
+  ],
+  "subreddits": [
+    "saas",
+    "startups"
+  ],
+  "count": 10,
+  "clusters": [
+    {
+      "label": "complaint",
+      "count": 9,
+      "avgPainScore": 88.9,
+      "postIds": [
+        "1ybq1f1",
+        "1yava08",
+        "1yav8dq",
+        "1yazf3c",
+        "1ybdtuj",
+        "1yauuby",
+        "1ybpmu5",
+        "1yaz3j5",
+        "1yb3oea"
+      ]
+    },
+    {
+      "label": "budget",
+      "count": 1,
+      "avgPainScore": 74.6,
+      "postIds": [
+        "1ybaqne"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "1ybq1f1",
+      "title": "Has anyone vibe-coded their own CRM instead of buying one? Was it actually worth it?",
+      "subreddit": "SaaS",
+      "author": "sendroai",
+      "score": 1,
+      "upvoteRatio": 1,
+      "numComments": 0,
+      "createdUtc": 1796290965,
+      "createdIso": "2026-12-03T09:42:45.000Z",
+      "permalink": "https://www.reddit.com/r/SaaS/comments/1ybq1f1/has_anyone_vibecoded_their_own_crm_instead_of/",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ybq1f1/has_anyone_vibecoded_their_own_crm_instead_of/",
+      "domain": "self.SaaS",
+      "flair": null,
+      "over18": false,
+      "isSelf": true,
+      "selftext": "We're considering vibe-coding our own CRM instead of subscribing to one of the many existing solutions.\n\nMost CRMs come packed with features, but honestly, we probably need only 20% of them. We'd rather build something that fits our exact workflow and that the entire team can com…",
+      "painPointSignals": {
+        "categories": [
+          "complaint",
+          "budget",
+          "alternative",
+          "question"
+        ],
+        "keywords": [
+          "bugs",
+          "issues",
+          "problems",
+          "has anyone",
+          "worth it",
+          "instead of",
+          "compared to"
+        ],
+        "hits": {
+          "complaint": [
+            "bugs",
+            "issues",
+            "problems"
+          ],
+          "question": [
+            "has anyone"
+          ],
+          "budget": [
+            "worth it"
+          ],
+          "alternative": [
+            "instead of",
+            "compared to"
+          ]
+        }
+      },
+      "painScore": 100,
+      "llmReadyMarkdown": "# Has anyone vibe-coded their own CRM instead of buying one? Was it actually worth it?\n\n- Subreddit: r/SaaS\n- Author: u/sendroai\n- Score: 1 | Comments: 0 | Pain score: 100\n- When: 2026-12-03T09:42:45.000Z\n- Link: https://www.reddit.com/r/SaaS/comments/1ybq1f1/has_anyone_vibecoded_their_own_crm_instead_of/\n- Signals: complaint, budget, alternative, question\n- Keywords: bugs, issues, problems, has a…"
+    },
+    {
+      "id": "1yava08",
+      "title": "I’m struggling to get my first clients for my web design agency. What am I doing wrong? i will not promote",
+      "subreddit": "startups",
+      "author": "Nunoel",
+      "score": 1,
+      "upvoteRatio": 1,
+      "numComments": 1,
+      "createdUtc": 1796207484,
+      "createdIso": "2026-12-02T10:31:24.000Z",
+      "permalink": "https://www.reddit.com/r/startups/comments/1yava08/im_struggling_to_get_my_first_clients_for_my_web/",
+      "url": "https://www.reddit.com/r/startups/comments/1yava08/im_struggling_to_get_my_first_clients_for_my_web/",
+      "domain": "self.startups",
+      "flair": "I will not promote",
+      "over18": false,
+      "isSelf": true,
+      "selftext": "Hey everyone!\n\n\n\nI run a web development agency, and we’re currently struggling quite a bit to land our first clients.\n\n\n\nWe only started the agency recently, so we’re still at the very beginning of our journey. So far, we haven’t managed to land a client outside of our personal …",
+      "painPointSignals": {
+        "categories": [
+          "complaint",
+          "budget",
+          "question"
+        ],
+        "keywords": [
+          "problem",
+          "advice",
+          "pricing",
+          "too much"
+        ],
+        "hits": {
+          "complaint": [
+            "problem"
+          ],
+          "question": [
+            "advice"
+          ],
+          "budget": [
+            "pricing",
+            "too much"
+          ]
+        }
+      },
+      "painScore": 97.8,
+      "llmReadyMarkdown": "# I’m struggling to get my first clients for my web design agency. What am I doing wrong? i will not promote\n\n- Subreddit: r/startups\n- Author: u/Nunoel\n- Score: 1 | Comments: 1 | Pain score: 97.8\n- When: 2026-12-02T10:31:24.000Z\n- Link: https://www.reddit.com/r/startups/comments/1yava08/im_struggling_to_get_my_first_clients_for_my_web/\n- Signals: complaint, budget, question\n- Keywords: problem, a…"
+    },
+    {
+      "id": "1yav8dq",
+      "title": "I’m struggling to get my first clients for my web design agency. What am I doing wrong? i will not promote",
+      "subreddit": "startups",
+      "author": "Nunoel",
+      "score": 1,
+      "upvoteRatio": 1,
+      "numComments": 1,
+      "createdUtc": 1796207324,
+      "createdIso": "2026-12-02T10:28:44.000Z",
+      "permalink": "https://www.reddit.com/r/startups/comments/1yav8dq/im_struggling_to_get_my_first_clients_for_my_web/",
+      "url": "https://www.reddit.com/r/startups/comments/1yav8dq/im_struggling_to_get_my_first_clients_for_my_web/",
+      "domain": "self.startups",
+      "flair": "I will not promote",
+      "over18": false,
+      "isSelf": true,
+      "selftext": "Hey everyone!\n\n\n\nI run a web development agency, and we’re currently struggling quite a bit to land our first clients.\n\n\n\nWe only started the agency recently, so we’re still at the very beginning of our journey. So far, we haven’t managed to land a client outside of our personal …",
+      "painPointSignals": {
+        "categories": [
+          "complaint",
+          "budget",
+          "question"
+        ],
+        "keywords": [
+          "problem",
+          "advice",
+          "pricing",
+          "too much"
+        ],
+        "hits": {
+          "complaint": [
+            "problem"
+          ],
+          "question": [
+            "advice"
+          ],
+          "budget": [
+            "pricing",
+            "too much"
+          ]
+        }
+      },
+      "painScore": 97.8,
+      "llmReadyMarkdown": "# I’m struggling to get my first clients for my web design agency. What am I doing wrong? i will not promote\n\n- Subreddit: r/startups\n- Author: u/Nunoel\n- Score: 1 | Comments: 1 | Pain score: 97.8\n- When: 2026-12-02T10:28:44.000Z\n- Link: https://www.reddit.com/r/startups/comments/1yav8dq/im_struggling_to_get_my_first_clients_for_my_web/\n- Signals: complaint, budget, question\n- Keywords: problem, a…"
+    }
+  ],
+  "llmReadyMarkdown": "# Pain-point research: CRM\n\n- Expanded queries: CRM | CRM alternative | CRM pricing | CRM frustrated | CRM recommendation | wish there was CRM\n- Subreddits: r/saas, r/startups\n- Source: arctic-shift\n- Posts scored: 10\n\n## Clusters\n\n- **complaint** — 9 posts, avg pain score 88.9\n- **budget** — 1 posts, avg pain score 74.6\n\n## Top posts\n\n### Has anyone vibe-coded their own CRM instead of buying one? Was it actually worth it?\n- r/SaaS · u/sendroai · score 1 · comments 0 · pain 100\n- https://www.reddit.com/r/SaaS/comments/1ybq1f1/has_anyone_vibecoded_their_own_crm_instead_of/\n\nWe're considering vibe-coding our own CRM instead of subscribing to one of the many existing solutions.\n\nMost CRMs come packed with features, but honestly, we probably need only 20% of them. We'd rather build something that fits our exact workflow and that the entire team can comfortably use.\n\nBut here's a  concern: building a working prototype in a couple of hours is one thing; deploying it and relying on it for everyday business operations is another.\n\nFor those who've actually done this:\n\n* How was your experience once the entire team started using it?\n* Were there unexpected bugs, maintenance issues or scalab"
+}

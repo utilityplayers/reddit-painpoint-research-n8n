@@ -1,0 +1,130 @@
+{
+  "runStatus": "SUCCEEDED",
+  "itemCount": 8,
+  "source": "arctic-shift",
+  "clusters": [
+    {
+      "label": "complaint",
+      "count": 5,
+      "avgPainScore": 77.6,
+      "postIds": [
+        "1ybq1f1",
+        "1yboyzk",
+        "1ybpmu5",
+        "1ybqjgv",
+        "1ybs2e2"
+      ]
+    },
+    {
+      "label": "alternative",
+      "count": 1,
+      "avgPainScore": 60.2,
+      "postIds": [
+        "1ybnijn"
+      ]
+    },
+    {
+      "label": "churn",
+      "count": 1,
+      "avgPainScore": 56,
+      "postIds": [
+        "1ybnlv9"
+      ]
+    },
+    {
+      "label": "budget",
+      "count": 1,
+      "avgPainScore": 45.2,
+      "postIds": [
+        "1ybqq66"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "1ybq1f1",
+      "title": "Has anyone vibe-coded their own CRM instead of buying one? Was it actually worth it?",
+      "subreddit": "SaaS",
+      "author": "sendroai",
+      "score": 1,
+      "numComments": 1,
+      "createdIso": "2026-12-03T09:42:45Z",
+      "permalink": "https://www.reddit.com/r/SaaS/comments/1ybq1f1/has_anyone_vibecoded_their_own_crm_instead_of/",
+      "selftext": "We're considering vibe-coding our own CRM instead of subscribing to one of the many existing solutions.\n\nMost CRMs come packed with features, but honestly, we probably need only 20% of them. We'd rather build something that fits our exact workflow and that the entire team can com…",
+      "painPointSignals": {
+        "categories": [
+          "complaint",
+          "budget",
+          "alternative",
+          "question"
+        ],
+        "keywords": [
+          "bugs",
+          "issues",
+          "problems",
+          "has anyone",
+          "worth it",
+          "instead of",
+          "compared to"
+        ],
+        "hits": {
+          "complaint": [
+            "bugs",
+            "issues",
+            "problems"
+          ],
+          "question": [
+            "has anyone"
+          ],
+          "budget": [
+            "worth it"
+          ],
+          "alternative": [
+            "instead of",
+            "compared to"
+          ]
+        }
+      },
+      "painScore": 100,
+      "source": "arctic-shift",
+      "llmReadyMarkdown": "# Has anyone vibe-coded their own CRM instead of buying one? Was it actually worth it?\n\n- Subreddit: r/SaaS\n- Author: u/sendroai\n- Score: 1 | Comments: 1 | Pain score: 100.0\n- When: 2026-12-03T09:42:45Z\n- Link: https://www.reddit.com/r/SaaS/comments/1ybq1f1/has_anyone_vibecoded_their_own_crm_instead_of/\n- Signals: complaint, budget, alternative, question\n- Keywords: bugs, issues, problems, has anyone, worth it, instead of, compared to\n\n## Post\n\nWe're considering vibe-coding our own CRM instead o…"
+    },
+    {
+      "id": "1yboyzk",
+      "title": "I built 5 free tools for trucking businesses after realizing that building a SaaS is easier than getting people to discover it.",
+      "subreddit": "SaaS",
+      "author": "ylberxhambazi",
+      "score": 1,
+      "numComments": 3,
+      "createdIso": "2026-12-03T08:34:40Z",
+      "permalink": "https://www.reddit.com/r/SaaS/comments/1yboyzk/i_built_5_free_tools_for_trucking_businesses/",
+      "selftext": "I've been working on invoicing software for the transportation industry.\n\nInstead of relying entirely on blog posts and SEO, I decided to build tools that solve smaller, everyday problems:\n\n* Trucking invoice generator\n* Invoice due date calculator\n* Detention pay calculator\n* Fu…",
+      "painPointSignals": {
+        "categories": [
+          "complaint",
+          "alternative",
+          "question"
+        ],
+        "keywords": [
+          "problems",
+          "has anyone",
+          "instead of"
+        ],
+        "hits": {
+          "complaint": [
+            "problems"
+          ],
+          "question": [
+            "has anyone"
+          ],
+          "alternative": [
+            "instead of"
+          ]
+        }
+      },
+      "painScore": 94.2,
+      "source": "arctic-shift",
+      "llmReadyMarkdown": "# I built 5 free tools for trucking businesses after realizing that building a SaaS is easier than getting people to discover it.\n\n- Subreddit: r/SaaS\n- Author: u/ylberxhambazi\n- Score: 1 | Comments: 3 | Pain score: 94.2\n- When: 2026-12-03T08:34:40Z\n- Link: https://www.reddit.com/r/SaaS/comments/1yboyzk/i_built_5_free_tools_for_trucking_businesses/\n- Signals: complaint, alternative, question\n- Keywords: problems, has anyone, instead of\n\n## Post\n\nI've been working on invoicing software for the tr…"
+    }
+  ]
+}

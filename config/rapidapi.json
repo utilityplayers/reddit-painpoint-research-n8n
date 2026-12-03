@@ -1,0 +1,10 @@
+{
+  "ownerSlug": "toolman98-toolman98-default",
+  "plannedApiSlug": "reddit-painpoint-search-api",
+  "plannedDocs": "https://rapidapi.com/toolman98-toolman98-default/api/reddit-painpoint-search-api",
+  "plannedGatewayHost": "reddit-painpoint-search-api.p.rapidapi.com",
+  "workerOrigin": "https://reddit-painpoint-api.toolman98.workers.dev",
+  "apifyActor": "https://apify.com/toolman98/reddit-painpoint-search-scraper",
+  "apifyConsole": "https://console.apify.com/actors/LNNjZrMuzCBqiVCWv",
+  "note": "The RapidAPI listing is upcoming. Origin Worker and Apify Actor are live. Gateway host and docs URL will work after the OpenAPI import."
+}

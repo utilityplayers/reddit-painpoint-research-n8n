@@ -1,0 +1,198 @@
+{
+  "name": "Reddit Pain-Point Miner to LLM Report",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Reddit pain-point miner \u2192 LLM report\n\n1. Open **Set Input** and replace `YOUR_API_PROXY_SECRET` (Worker origin, works today) *or* switch the HTTP node to RapidAPI once the listing is public (`YOUR_RAPIDAPI_KEY` + `reddit-painpoint-search-api.p.rapidapi.com`).\n2. Set a product or category (`CRM`, `invoice automation`, \u2026) and optional subreddits.\n3. Import this JSON into n8n and click Test workflow.\n\nDocs / origin: https://reddit-painpoint-api.toolman98.workers.dev/openapi.json\nApify Actor: https://apify.com/toolman98/reddit-painpoint-search-scraper\nRepo: https://github.com/utilityplayers/reddit-painpoint-research-n8n\n\nNo secrets are stored in this template.",
+        "height": 360,
+        "width": 420,
+        "color": 5
+      },
+      "id": "0f2a75b3-5221-5d0f-9b37-3090e47ecc16",
+      "name": "Docs \u2014 Reddit Pain-Point Miner",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        80,
+        80
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "8c68a578-a1de-51cf-b1e9-cd4d5fce31e8",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        160,
+        500
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "704662e3-2234-570f-8a3d-68999d2efe94",
+              "name": "query",
+              "value": "CRM",
+              "type": "string"
+            },
+            {
+              "id": "339bd8de-9287-5fad-b0cf-d60010717923",
+              "name": "subreddits",
+              "value": "saas,startups",
+              "type": "string"
+            },
+            {
+              "id": "98f30dd8-8aaa-5161-9c38-9291a3b825ba",
+              "name": "time",
+              "value": "year",
+              "type": "string"
+            },
+            {
+              "id": "633099d3-33a6-538d-b8a0-c65a79791f07",
+              "name": "limit",
+              "value": "10",
+              "type": "string"
+            },
+            {
+              "id": "438b6bdb-4fea-525a-9a21-fd17d1743110",
+              "name": "apiBaseUrl",
+              "value": "https://reddit-painpoint-api.toolman98.workers.dev",
+              "type": "string"
+            },
+            {
+              "id": "5bc24d97-2de4-5b64-8518-1c52a2b148e2",
+              "name": "apiProxySecret",
+              "value": "YOUR_API_PROXY_SECRET",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "7adddf2c-273c-5769-a14c-4965bfb9d369",
+      "name": "Set Input",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        420,
+        500
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $json.apiBaseUrl }}/v1/painpoints",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "q",
+              "value": "={{ $json.query }}"
+            },
+            {
+              "name": "subreddits",
+              "value": "={{ $json.subreddits }}"
+            },
+            {
+              "name": "time",
+              "value": "={{ $json.time }}"
+            },
+            {
+              "name": "limit",
+              "value": "={{ $json.limit }}"
+            },
+            {
+              "name": "includeMarkdown",
+              "value": "true"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Api-Proxy-Secret",
+              "value": "={{ $json.apiProxySecret }}"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 90000
+        }
+      },
+      "id": "dcfb9d06-7bc7-5ad7-9710-f707c7ab3110",
+      "name": "Mine Reddit Pain Points",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        500
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "\nconst src = $input.first().json || {};\nconst posts = Array.isArray(src.posts) ? src.posts : [];\nconst clusters = Array.isArray(src.clusters) ? src.clusters : [];\nconst digest = src.llmReadyMarkdown || '';\nconst top = posts\n  .slice()\n  .sort((a, b) => (b.painScore || 0) - (a.painScore || 0))\n  .slice(0, 8)\n  .map((p) => ({\n    id: p.id,\n    title: p.title,\n    subreddit: p.subreddit,\n    author: p.author,\n    score: p.score,\n    numComments: p.numComments,\n    painScore: p.painScore,\n    signals: (p.painPointSignals && p.painPointSignals.categories) || [],\n    permalink: p.permalink,\n    markdown: p.llmReadyMarkdown || '',\n  }));\nconst prompt = [\n  digest,\n  '',\n  '## Follow-up for the LLM',\n  '',\n  'Turn the research digest above into: (1) a 8-bullet executive summary of customer pain, (2) a table of opportunities vs. existing tools, (3) three product bets a founder could ship in 30 days, (4) verbatim quotes worth saving.',\n].join('\\n');\nreturn [{\n  json: {\n    query: src.query,\n    expandedQueries: src.expandedQueries || [],\n    subreddits: src.subreddits || [],\n    source: src.source,\n    count: src.count || posts.length,\n    clusters,\n    topPosts: top,\n    markdown: digest,\n    prompt,\n  }\n}];\n"
+      },
+      "id": "0aa15e55-e219-5044-83c3-609314993214",
+      "name": "Format LLM Report",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1020,
+        500
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Set Input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Input": {
+      "main": [
+        [
+          {
+            "node": "Mine Reddit Pain Points",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mine Reddit Pain Points": {
+      "main": [
+        [
+          {
+            "node": "Format LLM Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

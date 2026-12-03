@@ -1,0 +1,42 @@
+{
+  "source": "arctic-shift",
+  "count": 1,
+  "query": "CRM pricing",
+  "posts": [
+    {
+      "id": "1ybriw4",
+      "title": "Got my first ever payment today. Thank you to everyone who gave me feedback 🙏",
+      "subreddit": "SaaS",
+      "author": "arturvsc",
+      "score": 1,
+      "upvoteRatio": 1,
+      "numComments": 0,
+      "createdUtc": 1796296390,
+      "createdIso": "2026-12-03T11:13:10.000Z",
+      "permalink": "https://www.reddit.com/r/SaaS/comments/1ybriw4/got_my_first_ever_payment_today_thank_you_to/",
+      "url": "https://i.redd.it/ip40cwsevb5i1.jpeg",
+      "domain": "i.redd.it",
+      "flair": null,
+      "over18": false,
+      "isSelf": false,
+      "selftext": "A few days ago I shared my side project here, a small tool that analyzes prediction markets from a screenshot, and a lot of you took the time to try it, roast it and send me ideas.  \nToday I got my first payment. It was the $1 first-week trial, so I'm not quitting anything yet 😅 …",
+      "painPointSignals": {
+        "categories": [
+          "budget"
+        ],
+        "keywords": [
+          "pricing",
+          "$1"
+        ],
+        "hits": {
+          "budget": [
+            "pricing",
+            "$1"
+          ]
+        }
+      },
+      "painScore": 37.2,
+      "llmReadyMarkdown": "# Got my first ever payment today. Thank you to everyone who gave me feedback 🙏\n\n- Subreddit: r/SaaS\n- Author: u/arturvsc\n- Score: 1 | Comments: 0 | Pain score: 37.2\n- When: 2026-12-03T11:13:10.000Z\n- Link: https://www.reddit.com/r/SaaS/comments/1ybriw4/got_my_first_ever_payment_today_thank_you_to/\n- Signals: budget\n- Keywords: pricing, $1\n\n## Post\n\nA few days ago I shared my side project here, a …"
+    }
+  ]
+}

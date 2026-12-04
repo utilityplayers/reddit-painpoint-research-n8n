@@ -7,5 +7,8 @@
   "workerOrigin": "https://reddit-painpoint-api.toolman98.workers.dev",
   "apifyActor": "https://apify.com/toolman98/reddit-painpoint-search-scraper",
   "apifyConsole": "https://console.apify.com/actors/LNNjZrMuzCBqiVCWv",
-  "note": "Live on RapidAPI under toolman98-toolman98-default as Reddit Pain-Point & Search Scraper API. Worker origin and Apify Actor remain available as alternative backends."
+  "note": "Live on RapidAPI under toolman98-toolman98-default as Reddit Pain-Point & Search Scraper API. Worker origin and Apify Actor remain available as alternative backends.",
+  "docsPricing": "https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api/pricing",
+  "apifyPricing": "$0.0008 per post (week-1 icebreaker)",
+  "apifyActorId": "LNNjZrMuzCBqiVCWv"
 }

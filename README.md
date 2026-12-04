@@ -5,8 +5,8 @@ Open-source starters that turn **public Reddit threads** into structured pain-po
 This repository is the 1:1 distribution companion to:
 
 - The live Cloudflare Worker API at [reddit-painpoint-api.toolman98.workers.dev](https://reddit-painpoint-api.toolman98.workers.dev) (`GET /health` and `GET /openapi.json` are public)
-- The Apify Actor [`toolman98/reddit-painpoint-search-scraper`](https://apify.com/toolman98/reddit-painpoint-search-scraper) (console: [LNNjZrMuzCBqiVCWv](https://console.apify.com/actors/LNNjZrMuzCBqiVCWv))
-- The live RapidAPI listing [Reddit Pain-Point & Search Scraper API](https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api) (`reddit-pain-point-search-scraper-api`) — see `config/rapidapi.json`
+- The no-code Apify Store entry [`toolman98/reddit-painpoint-search-scraper`](https://apify.com/toolman98/reddit-painpoint-search-scraper) (console: [LNNjZrMuzCBqiVCWv](https://console.apify.com/actors/LNNjZrMuzCBqiVCWv)) — week-1 icebreaker pricing **$0.0008 per post**
+- The live RapidAPI listing (subscribe here): [Reddit Pain-Point & Search Scraper API](https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api) · [Pricing](https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api/pricing) — see `config/rapidapi.json`
 
 It ships runnable **Python**, **Node.js** and **cURL** examples, **real (abridged) JSON from live smoke tests**, and an **importable n8n workflow**. Zero secrets in the repo — placeholders only.
 
@@ -87,13 +87,25 @@ python3 python/painpoint_miner.py "CRM" saas,startups
 # or: ./curl/painpoints.sh "CRM" saas,startups
 ```
 
+### 10-second curl
+
+Subscribe on the [RapidAPI listing](https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api), export `RAPIDAPI_KEY`, and run:
+
+```bash
+curl -sS "https://reddit-pain-point-search-scraper-api.p.rapidapi.com/v1/painpoints?q=CRM&subreddits=saas,startups&time=year&limit=10&includeMarkdown=true" \
+  -H "X-RapidAPI-Key: $RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: reddit-pain-point-search-scraper-api.p.rapidapi.com"
+```
+
+The same call via the helper script is [`curl/painpoints.sh`](curl/painpoints.sh). To use the Worker origin instead, set `API_PROXY_SECRET` as shown in `.env.example`.
+
 ### n8n
 
 1. In n8n: **Workflows → ⋯ → Import from File**, pick [`n8n/reddit-painpoint-miner-to-llm-report.json`](n8n/reddit-painpoint-miner-to-llm-report.json).
 2. Open **Set Input** and replace `YOUR_API_PROXY_SECRET`.
 3. Click **Test workflow**. Append an OpenAI / Anthropic / local LLM node to the `prompt` field if you want a written report.
 
-To use the live RapidAPI listing, change `apiBaseUrl` to `https://reddit-pain-point-search-scraper-api.p.rapidapi.com` and swap the header to `X-RapidAPI-Key` / `X-RapidAPI-Host`. Hub docs: https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api
+To use the live RapidAPI listing, change `apiBaseUrl` to `https://reddit-pain-point-search-scraper-api.p.rapidapi.com` and swap the header to `X-RapidAPI-Key` / `X-RapidAPI-Host`. Subscribe / docs: https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api — pricing: https://rapidapi.com/toolman98-toolman98-default/api/reddit-pain-point-search-scraper-api/pricing
 
 ## Live sample (abridged)
 
@@ -135,9 +147,17 @@ From a production smoke test of `GET /v1/painpoints?q=CRM&subreddits=saas,startu
 
 The Apify cloud test run `DXcaBC4qtz9DtCfhR` finished **SUCCEEDED** in 7.4s with 8 dataset items and the same CRM research query. See [`examples/apify-cloud-test-sample.json`](examples/apify-cloud-test-sample.json).
 
-## Apify Actor
+## No-code on Apify Store
 
-[`toolman98/reddit-painpoint-search-scraper`](https://apify.com/toolman98/reddit-painpoint-search-scraper) supports the same four modes (`painpoints`, `search`, `subreddit`, `thread`) and writes one dataset record per post, with Pay-Per-Event pricing (`post-extracted` at $0.001). Keep it in mind if you prefer a crawl budget over a REST call.
+Prefer a form in the browser instead of a REST call? Open the live Store page [toolman98/reddit-painpoint-search-scraper](https://apify.com/toolman98/reddit-painpoint-search-scraper) and click **Try for free**. It supports the same four modes (`painpoints`, `search`, `subreddit`, `thread`) and writes one dataset record per post. Week-1 icebreaker pricing is **$0.0008 per post** (`post-extracted`), plus the platform start fee. Console: [LNNjZrMuzCBqiVCWv](https://console.apify.com/actors/LNNjZrMuzCBqiVCWv).
+
+Optional Actor curl (uses an [Apify API token](https://console.apify.com/settings/integrations), never commit it):
+
+```bash
+curl -sS "https://api.apify.com/v2/acts/toolman98~reddit-painpoint-search-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"mode":"painpoints","query":"CRM","subreddits":["saas","startups"],"time":"year","limit":10,"includeMarkdown":true}'
+```
 
 ## License
 
